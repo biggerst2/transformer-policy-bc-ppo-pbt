@@ -1,0 +1,12 @@
+numpy
+pandas
+torch>=2.1
+gymnasium
+stable-baselines3
+optuna
+boto3
+requests
+yfinance
+supabase
+python-dotenv
+tqdm
